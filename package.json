@@ -1,18 +1,10 @@
 {
-  "name": "abyssal-living-deep",
+  "name": "hyper3d-sunken-relics",
   "version": "3.5.0",
   "type": "module",
-  "description": "A seeded underwater world beneath ABYSSAL's procedural ocean: coral reefs, kelp forests, marine life, volumetric light and a bioluminescent deep, with live generation and weather dials.",
+  "description": "沉没之境：基于 ABYSSAL 的海底探索改造，加入 Hyper3D Rodin MCP 生成的遗迹模型。",
   "license": "MIT",
   "author": "Davi (Token-Gremlin) <https://github.com/Token-Gremlin>",
-  "homepage": "https://github.com/emollick/abyssal-living-deep#readme",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/emollick/abyssal-living-deep.git"
-  },
-  "bugs": {
-    "url": "https://github.com/emollick/abyssal-living-deep/issues"
-  },
   "keywords": [
     "threejs",
     "webgl2",
