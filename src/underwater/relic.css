@@ -1,0 +1,46 @@
+:root { --dive-paper:#eaf6f5; --dive-muted:#b3d9de; --dive-accent:#89e7dc; }
+body.diving { font-family: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+.dive-wordmark { letter-spacing:.18em; font-size:24px; font-weight:500; }
+.dive-caption h1 { font-family:inherit; font-size:clamp(30px,4vw,56px);font-weight:450;letter-spacing:.035em; }
+.dive-caption p { font-size:16px; }
+#expedition .dive-action,#expedition .dive-site { font-size:14px; }
+.relic-controls { position:absolute;left:36px;top:96px;pointer-events:auto;width:340px;max-width:calc(100vw - 72px);padding:16px 18px;background:#041820b8;border:1px solid #89e7dc38;backdrop-filter:blur(12px); }
+.relic-kicker {font:12px/1.5 ui-monospace,monospace;letter-spacing:.15em;color:#89e7dc;}
+#relic-status {font-size:14px;line-height:1.6;margin:7px 0 12px;color:#d2e8e9;}
+.relic-buttons {display:flex;gap:8px;flex-wrap:wrap;}
+#expedition .relic-controls button {min-height:42px;padding:8px 12px;font-size:14px;border:1px solid #aedee64a;background:#19485050;}
+.relic-destinations {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px;}
+#expedition .relic-destinations button {display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:58px;text-align:left;}
+.relic-destinations button span {font-size:12px;opacity:.75;}
+#expedition .relic-destinations button[aria-pressed=true] {background:#c1f1eb;color:#06272d;border-color:#c1f1eb;}
+.relic-about li {margin:12px 0;font-size:16px;}
+.relic-about ul {padding-left:22px;}
+#expedition .relic-controls button:disabled {opacity:.45;cursor:wait;}
+#expedition .relic-controls button:focus-visible {outline:2px solid #baffee;outline-offset:3px;}
+.relic-about p {font-size:16px;line-height:1.85;}
+.relic-about h2 {font-family:inherit;}
+.relic-close {font-size:16px;padding:10px 20px;}
+body.dive-clean .relic-controls {opacity:0;pointer-events:none;}
+body.dive-clean .relic-controls button {pointer-events:none!important;}
+.lab-note,.lab-stat {font-size:13px!important;}
+.lab-tabs button,.lab-quiet,.lab-button,.lab-control-label,.dive-lab label {font-size:14px!important;}
+@media(max-width:720px) {
+  .dive-header {inset:16px 16px auto;gap:10px;flex-wrap:wrap;}
+  .dive-wordmark {font-size:20px;}
+  .dive-actions {gap:3px;}
+  #expedition .dive-actions .dive-action {padding:0 8px;min-height:38px;font-size:13px;}
+  .relic-controls {top:112px;left:16px;max-width:calc(100vw - 32px);padding:10px 12px;}
+  .relic-kicker {font-size:12px;}
+  .relic-buttons {gap:6px;}
+  .relic-destinations {gap:6px;margin-bottom:8px;}
+  #expedition .relic-destinations button {min-height:44px;}
+  .relic-destinations button span {display:none;}
+  #relic-status {margin:4px 0 8px;}
+  #expedition .relic-controls button {min-height:40px;padding:6px 9px;}
+  .dive-caption {left:20px;bottom:150px;max-width:calc(100vw - 80px);}
+  .dive-caption p {font-size:14px;}
+  .dive-depth {right:16px;}
+  .dive-sites {width:100%;}
+  .dive-bottom {left:20px;right:16px;}
+}
+@media(max-height:600px) { .relic-controls {top:76px;padding:8px 12px;width:300px;} .relic-kicker {display:none;} .relic-destinations {gap:4px;margin-bottom:6px;} #expedition .relic-destinations button {min-height:36px;padding:4px 8px;} .relic-destinations button span {display:none;} .dive-caption h1 {font-size:28px;} }

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gate",
+    "prompt": "A single exquisitely detailed ancient fantasy portal shrine game environment prop: a tall circular weathered pale limestone gateway held by two broad sculpted stone pillars on a short stepped stone plinth, ornate concentric carved geometric reliefs and subtle aged bronze inlays, eroded chipped edges, sparse barnacles and deep green marine algae in crevices. Strong monumental silhouette, empty open circular center, thick solid construction and flat stable underside. Premium realistic stylized PBR limestone and patinated bronze, complete isolated object, all parts attached, no surrounding terrain, no ocean, no water, no people, no text, no logo.",
+    "parameters": {
+      "tier": "Gen-2.5-Medium",
+      "material": "PBR",
+      "mesh_mode": "Quad",
+      "geometry_file_format": "glb"
+    },
+    "generation_id": "8211aaea-31c9-4caf-9f38-29a4931b8f1c",
+    "display_url": "https://hyper3d.ai/workspace/rodin/8211aaea-31c9-4caf-9f38-29a4931b8f1c",
+    "status": "completed",
+    "account": "AIwhos",
+    "file": "Hyper3D_遗迹之门_新账号_20260908.glb",
+    "sha256": "691cbdd36329b12e4e67c9c7e305f24d4a7c611e0e6c26590cbd425416b4caa1"
+  },
+  {
+    "id": "stele",
+    "prompt": "A single ancient underwater stone stele artifact, freestanding upright weathered limestone monument on a low broad stepped plinth, elegant asymmetrical chipped top, carved concentric celestial symbols and geometric relief patterns without readable letters, layered eroded stone, subtle barnacles and dark green marine algae attached to crevices, restrained aged bronze inlay details. Strong recognizable silhouette and thick solid construction, flat stable underside. Premium realistic stylized game environment prop, PBR stone and patinated metal, full isolated object centered, no surrounding terrain, no water, no background environment, no humans, no text, no logo.",
+    "parameters": {
+      "tier": "Gen-2.5-Medium",
+      "material": "PBR",
+      "mesh_mode": "Quad",
+      "geometry_file_format": "glb"
+    },
+    "generation_id": "531df94d-ec45-4d60-b901-9952e233257a",
+    "display_url": "https://hyper3d.ai/workspace/rodin/531df94d-ec45-4d60-b901-9952e233257a",
+    "status": "completed",
+    "account": "AIwhos",
+    "file": "Hyper3D_海底石碑_新账号_20260908.glb",
+    "sha256": "171701f06d7dee46aa2e9c69519fc58f773b174f1effe1701535aef32ef7aa0f"
+  },
+  {
+    "id": "wreck",
+    "prompt": "A single complete recognizable shipwreck of a small antique wooden sailing cargo ship, elongated hull with beautiful curved prow and stern, damaged open deck revealing heavy timber ribs, fractured wooden planks, two short snapped mast stumps without sails, no tall masts or rigging, side rail partially broken, a few dark oxidized bronze fittings, sparse barnacles and green marine algae clinging to old wood. Upright hull resting stably on its keel, long axis horizontal, viewed as an isolated miniature maritime archaeological artifact. Cohesive full wreck in one object, premium realistic stylized PBR weathered wood and metal, all parts attached, no ocean, no water, no seabed or landscape, no people, no text, no logos.",
+    "parameters": {
+      "tier": "Gen-2.5-Medium",
+      "material": "PBR",
+      "mesh_mode": "Quad",
+      "geometry_file_format": "glb"
+    },
+    "generation_id": "9f821f72-cca2-4e42-9944-dfe4d5f05c91",
+    "display_url": "https://hyper3d.ai/workspace/rodin/9f821f72-cca2-4e42-9944-dfe4d5f05c91",
+    "status": "completed",
+    "account": "AIwhos",
+    "file": "Hyper3D_木船残骸_新账号_20260908.glb",
+    "sha256": "df4f2a79ddf05801f40163fb76e1e611502c4ac577b134d1ba8bb35695a5a732"
+  },
+  {
+    "id": "chest",
+    "prompt": "A single ornate sunken treasure chest, dark weathered walnut wooden planks reinforced with thick aged bronze bands and corner fittings, rounded arched lid hinged open at approximately sixty degrees, filled with an irregular visible pile of old gold coins and three muted turquoise gemstones, solid readable silhouette, front lock plate with a simple circular keyhole, sparse barnacles and small patches of deep green marine algae on exterior lower edges. Flat bottom resting upright, all parts attached as one static display prop. Premium realistic stylized game environment asset, high quality PBR wood, bronze and gold materials, full isolated object visible, no ground plane, no scenery, no water, no people, no text, no logos.",
+    "parameters": {
+      "tier": "Gen-2.5-Medium",
+      "material": "PBR",
+      "mesh_mode": "Quad",
+      "geometry_file_format": "glb"
+    },
+    "generation_id": "86688897-f371-4b09-9cb3-73e92eca4366",
+    "display_url": "https://hyper3d.ai/workspace/rodin/86688897-f371-4b09-9cb3-73e92eca4366",
+    "status": "completed",
+    "account": "AIwhos",
+    "file": "Hyper3D_沉海宝箱_新账号_20260908.glb",
+    "sha256": "480049c716c1d411a3211febef192fc11c24cd0cc167924ff121262a3d05b2a9"
+  }
+]

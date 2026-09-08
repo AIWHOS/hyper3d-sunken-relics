@@ -65,31 +65,31 @@ export class Expedition {
     root.innerHTML=`
       <div class="dive-shade"></div>
       <header class="dive-header">
-        <div class="dive-brand"><span class="dive-wordmark">ABYSSAL</span></div>
+        <div class="dive-brand"><span class="dive-wordmark">沉没之境</span></div>
         <nav class="dive-actions" aria-label="Explorer tools">
-          <button class="dive-action" id="dive-surface" aria-label="Ascend to the surface">${icon('up')}<span>Ascend</span></button>
-          <button class="dive-action" id="dive-descend" aria-label="Descend to the abyss"><span aria-hidden="true">↓</span><span>Descend</span></button>
-          <button class="dive-action" id="dive-chart" aria-label="Explore the ocean" title="Exploration chart (C)">${icon('chart')}<span>Explore</span></button>
-          <button class="dive-action" id="dive-lab-toggle" aria-expanded="false" aria-controls="dive-lab">${icon('lab')}<span>World lab</span></button>
+          <button class="dive-action" id="dive-surface" aria-label="Ascend to the surface">${icon('up')}<span>上浮</span></button>
+          <button class="dive-action" id="dive-descend" aria-label="Descend to the abyss"><span aria-hidden="true">↓</span><span>下潜</span></button>
+          <button class="dive-action" id="dive-chart" aria-label="Explore the ocean" title="Exploration chart (C)">${icon('chart')}<span>地图</span></button>
+          <button class="dive-action" id="dive-lab-toggle" aria-expanded="false" aria-controls="dive-lab">${icon('lab')}<span>海洋设置</span></button>
           <button class="dive-action help-action" id="dive-help-toggle" aria-label="Help and credits">?</button>
         </nav>
       </header>
-      <div class="dive-journey" id="dive-journey" hidden><span id="journey-label"></span><button id="journey-stop">Stop here</button><progress id="journey-progress" max="1" value="0" aria-label="Journey progress"></progress></div>
+      <div class="dive-journey" id="dive-journey" hidden><span id="journey-label"></span><button id="journey-stop">停在这里</button><progress id="journey-progress" max="1" value="0" aria-label="Journey progress"></progress></div>
       <section class="dive-caption" aria-label="Current dive site"><h1 id="dive-title">The breathing sea</h1><p id="dive-subtitle">Drift with the waves, or dive into the world below.</p><div class="dive-fauna" id="fauna-readout" aria-label="Nearby animal life"></div><div class="surface-entry" id="surface-entry" hidden><button id="begin-dive">Dive below</button></div></section>
       <div class="dive-depth"><strong id="dive-depth-value">13.0</strong> m<small id="depth-reference">BELOW THE SURFACE</small><nav class="depth-stops" aria-label="Depth stops">${[[0,'Surface'],[200,'Twilight'],[600,'Lower twilight'],[1000,'Midnight'],['vent','Vent field']].map(([d,l])=>`<button data-depth="${d}" aria-label="Travel to ${d===0?'the surface':d==='vent'?'the vent field':`${d} metres`}"><i></i><span>${d===0?'0':d==='vent'?'≈1,400':d.toLocaleString()}<small>${l}</small></span></button>`).join('')}</nav></div>
       <footer class="dive-bottom">
         <nav class="dive-sites" aria-label="Dive sites">${HABITATS.map(h=>`<button class="dive-site" data-site="${h.id}" aria-label="Visit ${h.name}" aria-pressed="${h.id==='reef'}"><span class="site-name">${h.short}</span></button>`).join('')}</nav>
         <div class="dive-transport"><div class="dive-transport-buttons">
-          <button class="dive-action" id="dive-drift" aria-pressed="true">Drift</button>
-          <button class="dive-action" id="dive-swim" aria-pressed="false">Swim</button>
-          <button class="dive-action" id="dive-observe" aria-label="Observe wildlife" aria-expanded="false" aria-controls="wildlife-watch" title="Observe wildlife (O)">Observe</button>
+          <button class="dive-action" id="dive-drift" aria-pressed="true">漂流</button>
+          <button class="dive-action" id="dive-swim" aria-pressed="false">游动</button>
+          <button class="dive-action" id="dive-observe" aria-label="Observe wildlife" aria-expanded="false" aria-controls="wildlife-watch" title="Observe wildlife (O)">观察</button>
           <button class="dive-action" id="dive-pause" aria-label="Pause simulation" title="Pause simulation (P)">${icon('pause')}</button>
           <button class="dive-action" id="dive-lamp" aria-label="Dive light" aria-pressed="false" title="Dive light (L)">${icon('lamp')}</button>
           <button class="dive-action" id="dive-photo" aria-label="Save a photograph" title="Save a photograph">${icon('camera')}</button>
-        </div><span class="dive-keyhint" id="dive-keyhint">Choose <kbd>Swim</kbd> to explore · <kbd>G</kbd> world lab · <kbd>H</kbd> hide controls</span></div>
+        </div><span class="dive-keyhint" id="dive-keyhint">Choose <kbd>游动</kbd> to explore · <kbd>G</kbd> world lab · <kbd>H</kbd> hide controls</span></div>
       </footer>
       <aside class="dive-lab" id="dive-lab" aria-label="Procedural world lab" hidden>
-        <div class="lab-header"><div class="lab-title-row"><h2>World lab</h2><button id="close-world-lab" aria-label="Close world lab">×</button></div><div class="lab-tabs" role="tablist" aria-label="World lab sections">${LAB_TABS.map(([id,label])=>`<button role="tab" id="lab-tab-${id}" data-lab-tab="${id}" aria-controls="lab-panel-${id}" aria-selected="${id==='world'}" tabindex="${id==='world'?0:-1}">${label}</button>`).join('')}</div></div>
+        <div class="lab-header"><div class="lab-title-row"><h2>海洋设置</h2><button id="close-world-lab" aria-label="Close world lab">×</button></div><div class="lab-tabs" role="tablist" aria-label="World lab sections">${LAB_TABS.map(([id,label])=>`<button role="tab" id="lab-tab-${id}" data-lab-tab="${id}" aria-controls="lab-panel-${id}" aria-selected="${id==='world'}" tabindex="${id==='world'?0:-1}">${label}</button>`).join('')}</div></div>
         <div class="lab-scroll" id="lab-scroll">
         <section class="lab-panel" id="lab-panel-world" data-lab-panel="world" role="tabpanel" aria-labelledby="lab-tab-world">
         <label for="world-seed">World seed</label><div class="dive-seed-row"><input id="world-seed" type="text" value="713" maxlength="40" spellcheck="false" aria-label="World seed"><button id="grow-seed" class="lab-button">Generate</button></div>
@@ -115,12 +115,12 @@ export class Expedition {
         <p class="lab-feedback" id="lab-feedback" role="status"></p><div class="lab-finish"><p class="lab-stat" id="world-stats"></p><button class="lab-quiet" id="reset-world">Reset recipe</button></div>
       </aside>
       <div class="dive-mobile" aria-label="Swimming controls"><button data-move="KeyW" aria-label="Swim forward">↑</button><button data-move="KeyE" aria-label="Swim up">＋</button><button data-move="KeyS" aria-label="Swim backward">↓</button><button data-move="KeyQ" aria-label="Swim down">−</button></div>
-      <button class="show-dive-ui" id="show-dive-ui">Show controls · H</button>
+      <button class="show-dive-ui" id="show-dive-ui">显示界面 · H</button>
     `;
     document.body.appendChild(root);this.root=root;
     const performanceReadout=document.createElement('p');performanceReadout.className='lab-stat';performanceReadout.id='world-performance';root.querySelector('.lab-view').appendChild(performanceReadout);
     const guide=document.createElement('dialog');guide.className='dive-help';guide.id='dive-guide';
-    guide.innerHTML=`<h2>Sky to abyss.</h2><p>This is one continuous ocean. Ascend vertically into the air, descend along the continental slope, or choose a depth stop. The four habitats are places in the same world. Stop a journey anywhere and take control.</p><dl><dt>Ascend / Descend</dt><dd>Travel to the surface or the 1,400-metre trench</dd><dt>W A S D</dt><dd>Swim in the direction you look</dd><dt>Drag</dt><dd>Look around; wheel to zoom</dd><dt>Q / E</dt><dd>Swim down / up, through the waterline</dd><dt>Shift</dt><dd>Move faster</dd><dt>1 – 4</dt><dd>Travel to a habitat</dd><dt>G / R</dt><dd>World lab / new seed</dd><dt>F / P / H</dt><dd>Swim or drift / pause / hide controls</dd><dt>L</dt><dd>Override the automatic deep-water light</dd></dl><p>Weather remains active at every depth. Waves, rain and storms stir the upper ocean; their motion fades as you descend. Deep upwelling carries nutrients into a surface bloom. Trigger a seafloor tremor and watch its expanding wave from above or below.</p><p>On touchscreens, drag to look and use the swimming buttons. Desktop graphics are recommended; lower the quality if your device struggles.</p><p>Everything is generated here. Travel speeds and transport times are compressed for exploration. This is an artistic simulation, not a predictive oceanographic model.</p><p>Built on <a href="https://github.com/Token-Gremlin/natural-disasters" target="_blank" rel="noopener">ABYSSAL by Token-Gremlin</a>, preserving its FFT ocean, atmosphere and extreme weather. MIT licensed.</p><button id="close-dive-guide">Back to the water</button>`;
+    guide.innerHTML=`<h2>Sky to abyss.</h2><p>This is one continuous ocean. Ascend vertically into the air, descend along the continental slope, or choose a depth stop. The four habitats are places in the same world. Stop a journey anywhere and take control.</p><dl><dt>Ascend / Descend</dt><dd>Travel to the surface or the 1,400-metre trench</dd><dt>W A S D</dt><dd>Swim in the direction you look</dd><dt>Drag</dt><dd>Look around; wheel to zoom</dd><dt>Q / E</dt><dd>Swim down / up, through the waterline</dd><dt>Shift</dt><dd>Move faster</dd><dt>1 – 4</dt><dd>Travel to a habitat</dd><dt>G / R</dt><dd>World lab / new seed</dd><dt>F / P / H</dt><dd>Swim or drift / pause / hide controls</dd><dt>L</dt><dd>Override the automatic deep-water light</dd></dl><p>Weather remains active at every depth. Waves, rain and storms stir the upper ocean; their motion fades as you descend. Deep upwelling carries nutrients into a surface bloom. Trigger a seafloor tremor and watch its expanding wave from above or below.</p><p>On touchscreens, drag to look and use the swimming buttons. Desktop graphics are recommended; lower the quality if your device struggles.</p><p>The ocean is generated here; this adaptation also loads a Hyper3D Rodin MCP model. Travel speeds and transport times are compressed for exploration. This is an artistic simulation, not a predictive oceanographic model.</p><p>Built on <a href="https://github.com/Token-Gremlin/natural-disasters" target="_blank" rel="noopener">ABYSSAL by Token-Gremlin</a>, preserving its FFT ocean, atmosphere and extreme weather. MIT licensed.</p><button id="close-dive-guide">Back to the water</button>`;
     document.body.appendChild(guide);this.guide=guide;
     guide.querySelector('dl').insertAdjacentHTML('beforeend','<dt>O / J</dt><dd>Observe wildlife / open the field journal</dd><dt>M</dt><dd>Enable or mute ocean sound</dd>');
     guide.querySelector('dl').insertAdjacentHTML('beforeend','<dt>C</dt><dd>Open the exploration chart</dd>');
@@ -398,7 +398,7 @@ export class Expedition {
     if(!on)this.captureDrift();
     document.body.classList.toggle('dive-swimming',on);
     $('dive-swim').setAttribute('aria-pressed',String(on));$('dive-drift').setAttribute('aria-pressed',String(!on));
-    $('dive-keyhint').innerHTML=on?'<kbd>WASD</kbd> swim · <kbd>Drag</kbd> look · <kbd>Q / E</kbd> down / up · <kbd>Shift</kbd> faster':'Choose <kbd>Swim</kbd> to explore · <kbd>G</kbd> world lab · <kbd>H</kbd> hide controls';
+    $('dive-keyhint').innerHTML=on?'<kbd>WASD</kbd> 游动 · 拖动画面环顾 · <kbd>Q / E</kbd> 下潜 / 上浮':'Choose <kbd>游动</kbd> to explore · <kbd>G</kbd> world lab · <kbd>H</kbd> hide controls';
   }
 
   setWeather(mode,immediate=false) {
@@ -496,7 +496,7 @@ export class Expedition {
     this.watch?.update(this.lastReadout);
     this.chart?.update();
     $('dive-depth-value').textContent=Math.abs(depth).toFixed(1);
-    $('depth-reference').textContent=depth>=0?'BELOW THE SURFACE':'ABOVE THE SURFACE';
+    $('depth-reference').textContent=depth>=0?'水面以下':'水面以上';
     $('dive-depth-value').dataset.depth=depth.toFixed(3);
     $('dive-depth-value').dataset.position=a.camera.position.toArray().map(v=>v.toFixed(3)).join(',');
     $('dive-depth-value').dataset.medium=Math.abs(depth)<.4?'waterline':depth>0?'water':'air';
@@ -559,7 +559,7 @@ export class Expedition {
   }
 
   photograph() {
-    this.app.render(0);const a=document.createElement('a');a.download=`abyssal-${Math.round(Math.max(0,-this.app.camera.position.y))}m-${this.world.seed}.png`;a.href=this.app.canvas.toDataURL('image/png');a.click();
+    this.app.render(0);const a=document.createElement('a');a.download=`hyper3d-sunken-relics-${Math.round(Math.max(0,-this.app.camera.position.y))}m-${this.world.seed}.png`;a.href=this.app.canvas.toDataURL('image/png');a.click();
   }
 
   notice(message,error=false) { $('lab-feedback').textContent=message;$('lab-feedback').classList.toggle('error',error);clearTimeout(this.noticeTimer);if(error){this.toggleLab(true);this.selectLabTab('world');}else if(message)this.noticeTimer=setTimeout(()=>$('lab-feedback').textContent='',3500); }

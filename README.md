@@ -2,9 +2,12 @@
 
 在一片可以探索的海洋中，寻找石门、古老石碑、木船残骸和沉海宝箱。
 
-[在线探索](https://aiwhos.github.io/hyper3d-sunken-relics/) · [GitHub 仓库](https://github.com/AIWHOS/hyper3d-sunken-relics)
-
 本项目基于 [emollick/abyssal-living-deep](https://github.com/emollick/abyssal-living-deep) 改造，原项目基于 [Token-Gremlin 的 ABYSSAL](https://github.com/Token-Gremlin/natural-disasters)。保留原作者版权声明和 MIT 许可；原版介绍见 [UPSTREAM_README](docs/UPSTREAM_README.md)。
+
+## 在线体验
+
+- [进入海底探索](https://aiwhos.github.io/hyper3d-sunken-relics/)
+- [GitHub 项目](https://github.com/AIWHOS/hyper3d-sunken-relics)
 
 ## 本次新增
 
@@ -44,14 +47,16 @@ npm run build
 
 ## 模型与制作记录
 
+当前四件资产均已在 **AIwhos** 新账号下重新生成（2026-09-08），模型文件与来源链接同步更新。
+
 四次生成均通过 Hyper3D Rodin MCP / rodin_generate，参数为 Gen-2.5-Medium、PBR、Quad、GLB。网页只加载已生成的文件，不在访问时消耗生成额度。
 
-| 模型 | 区域 | 生成 ID |
+| 模型 | 区域 | 新账号生成结果 |
 |---|---|---|
-| 遗迹之门 | 珊瑚礁中心 | 38a7da03-5212-40f4-8d4d-32b6bcdd8051 |
-| 古老石碑 | 遗迹附近 | 706d575e-380d-4a2f-bfeb-f4d3a69bbbc0 |
-| 木船残骸 | 海带林边缘 | 87ad1c6a-c19d-4e41-8829-c37cca1507b6 |
-| 沉海宝箱 | 珊瑚礁区域 | 7c1e035f-7ad9-410e-b7d5-f81e54edc86a |
+| 遗迹之门 | 珊瑚礁中心 | [查看生成结果](https://hyper3d.ai/workspace/rodin/8211aaea-31c9-4caf-9f38-29a4931b8f1c) |
+| 古老石碑 | 遗迹附近 | [查看生成结果](https://hyper3d.ai/workspace/rodin/531df94d-ec45-4d60-b901-9952e233257a) |
+| 木船残骸 | 海带林边缘 | [查看生成结果](https://hyper3d.ai/workspace/rodin/9f821f72-cca2-4e42-9944-dfe4d5f05c91) |
+| 沉海宝箱 | 珊瑚礁区域 | [查看生成结果](https://hyper3d.ai/workspace/rodin/86688897-f371-4b09-9cb3-73e92eca4366) |
 
 模型来源面板提供四个永久结果页。源文件在 public/models；尺寸、摆放、观察点和生成 ID 在 src/underwater/RelicCatalog.js。材质沿用原始颜色、法线、粗糙度和金属度贴图，适配海洋渲染流程。
 

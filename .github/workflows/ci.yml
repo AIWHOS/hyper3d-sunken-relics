@@ -48,12 +48,12 @@ jobs:
         run: du -sh dist && ls -lh dist/assets
 
   no-external-assets:
-    name: No external assets
+    name: Source directory hygiene
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      # Everything this project renders is generated at runtime. Binary art
+      # Ocean geometry is generated; imported GLB assets live in public/models. Binary art
       # assets in src/ would break that promise silently, so fail loudly.
       - name: Check src/ contains only code
         run: |
@@ -61,7 +61,7 @@ jobs:
             ! -name '*.js' ! -name '*.glsl' ! -name '*.wgsl' ! -name '*.css' \
             -print)
           if [ -n "$offenders" ]; then
-            echo "::error::Non-code files found under src/ — this project ships no assets:"
+            echo "::error::Non-code files found under src/ — keep imported assets under public/models:"
             echo "$offenders"
             exit 1
           fi

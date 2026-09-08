@@ -28,5 +28,4 @@ desktop.ini
 npm-debug.log*
 yarn-error.log*
 
-# Local hosting configuration
 .openai/

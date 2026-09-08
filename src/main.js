@@ -15,14 +15,14 @@ function fail(err) {
   console.error(err);
   if (!boot.isConnected) document.body.appendChild(boot);
   boot.classList.remove('hidden'); boot.removeAttribute('aria-hidden'); boot.inert = false;
-  bootMsg.textContent = 'The ocean could not start in this browser.';
+  bootMsg.textContent = '这个浏览器暂时无法启动海洋场景。';
   bootErr.replaceChildren();
   const message = document.createElement('p');
-  message.textContent = 'This scene needs WebGL2 and hardware acceleration. Try a current desktop browser, or close other graphics-heavy tabs and reload.';
-  const retry = document.createElement('button'); retry.textContent = 'Reload the scene';
+  message.textContent = '场景需要 WebGL2 和硬件加速。请尝试使用桌面浏览器，或关闭其他占用显卡的页面后重试。';
+  const retry = document.createElement('button'); retry.textContent = '重新载入';
   retry.style.marginTop = '16px'; retry.onclick = () => location.reload();
   const details = document.createElement('details'), summary = document.createElement('summary'), detail = document.createElement('pre');
-  summary.textContent = 'Technical details'; detail.textContent = String(err?.message || err); details.append(summary, detail);
+  summary.textContent = '错误详情'; detail.textContent = String(err?.message || err); details.append(summary, detail);
   details.style.marginTop = '16px'; bootErr.append(message, retry, details);
 }
 
@@ -56,6 +56,12 @@ async function main() {
   const { Expedition } = await import('./underwater/Expedition.js');
   app.expedition = new Expedition(app);
 
+  progress('准备海底藏品', .94);
+  const { Hyper3DRelic } = await import('./underwater/Hyper3DRelic.js');
+  app.hyper3dRelic = new Hyper3DRelic(app);
+  // Start exploring immediately while imported models load independently.
+  const { registerRelicTools } = await import('./underwater/RelicTools.js');
+  app.relicTools = registerRelicTools(app.hyper3dRelic);
   app.start();
   setTimeout(() => {
     boot.classList.add('hidden');
