@@ -4,7 +4,7 @@ A procedural expansion of [ABYSSAL by Token-Gremlin](https://github.com/Token-Gr
 
 [**Explore the living deep**](https://abyssal-living-deep.netlify.app/)
 
-![The sea-level opening, with a direct route into the reef](docs/media/living-surface.jpg)
+![The sea-level opening, with a direct route into the reef](media/living-surface.jpg)
 
 ## One ocean, four habitats
 
@@ -27,17 +27,17 @@ Detailed seabed tiles and instanced scenery follow a bounded neighbourhood aroun
 
 Numeric and text seeds are reproducible; **New seed** grows another landscape. **Reset recipe** restores the seed, world, weather and automatic dive-light defaults. **Copy world link** includes the seed, starting view, procedural dials, weather settings, dive-light override and any explicit quality choice. **View & controls**, beneath each tab, contains the waterline view, rendering quality and help.
 
-![Generated coral colonies rooted in irregular limestone shelves](docs/media/living-reef.jpg)
+![Generated coral colonies rooted in irregular limestone shelves](media/living-reef.jpg)
 
 | The sunken forest | Into the blue |
 | --- | --- |
-| ![Seals above a procedural kelp forest](docs/media/living-kelp.jpg) | ![Sunfish, tuna and squid near a whale](docs/media/living-blue.jpg) |
+| ![Seals above a procedural kelp forest](media/living-kelp.jpg) | ![Sunfish, tuna and squid near a whale](media/living-blue.jpg) |
 
 The descent has overlapping animal communities. Around **200 metres**, lanternfish, hatchetfish, squid and midwater shrimp gather beside the canyon. At **600 metres**, vampire squid and dragonfish join them. At **1,000 metres**, anglerfish, gulper eels and flapjack octopuses appear. Sea pens and brittle stars occupy the slope; the vent garden has a separate community on the bottom. The **Nearby** line names animals close to your position.
 
-![Vampire squid, dragonfish and hatchetfish in the lower twilight](docs/media/living-twilight.jpg)
+![Vampire squid, dragonfish and hatchetfish in the lower twilight](media/living-twilight.jpg)
 
-![Anglerfish, octopuses, isopods and brittle stars in the midnight garden](docs/media/living-deep.jpg)
+![Anglerfish, octopuses, isopods and brittle stars in the midnight garden](media/living-deep.jpg)
 
 The 25 creature types have generated anatomy, seeded proportions and markings, and movement suited to their bodies. Fish turn and bank into their direction of travel; tail and fin strokes respond to swimming effort. Sunfish paddle with their tall fins, seals sweep their hindquarters sideways, and squid contract their mantles as they jet backward. Rays, turtles and the whale alternate stronger strokes with quieter gliding. Jellies and long drifting chains are sparse at the default settings.
 
@@ -148,7 +148,7 @@ Deploy `dist/` to any static host. `netlify.toml` contains the Netlify build set
 ?place=far-vents&seed=713&lamp=on
 ```
 
-Supported sites: `reef`, `kelp`, `blue`, `deep`. A fresh visit, including a seed-only link, starts floating at sea level. An explicit `site` link starts inside that habitat; `surface=1` instead starts at sea level above it, and `surface=waterline` puts the lens at the air/water boundary. `depth=200` starts on the canyon route. The default world seed is 713. Numeric recipes are clamped to the supported dial ranges, and text seeds become a stable 32-bit seed. The original quality and profiling parameters continue to work; see the [upstream documentation](docs/UPSTREAM.md).
+Supported sites: `reef`, `kelp`, `blue`, `deep`. A fresh visit, including a seed-only link, starts floating at sea level. An explicit `site` link starts inside that habitat; `surface=1` instead starts at sea level above it, and `surface=waterline` puts the lens at the air/water boundary. `depth=200` starts on the canyon route. The default world seed is 713. Numeric recipes are clamped to the supported dial ranges, and text seeds become a stable 32-bit seed. The original quality and profiling parameters continue to work; see the [upstream documentation](UPSTREAM.md).
 
 An explicit `place` link starts at a chart destination. Copying a link after arriving there preserves that destination and recipe. A `surface=1` override still starts at sea level. Place identifiers are `reef-ridges`, `reef-channels`, `reef-gardens`, `kelp-avenues`, `kelp-clearings`, `kelp-outer`, `shelf-edge`, `canyon-wall`, `vent-belt`, `basalt-plain`, and `far-vents`.
 
@@ -188,4 +188,4 @@ Biome checks sample kilometre-long cross-sections away from arrival points, ever
 
 Based on **ABYSSAL / natural-disasters**, created by **Davi (Token-Gremlin)**. The original authorship, Git history and MIT license are retained. This fork adds the procedural underwater world. Three.js is the sole runtime dependency.
 
-[MIT license](LICENSE) · [Original project](https://github.com/Token-Gremlin/natural-disasters) · [Original documentation and references](docs/UPSTREAM.md)
+[MIT license](../LICENSE) · [Original project](https://github.com/Token-Gremlin/natural-disasters) · [Original documentation and references](UPSTREAM.md)

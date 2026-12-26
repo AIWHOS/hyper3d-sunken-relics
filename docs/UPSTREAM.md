@@ -3,14 +3,14 @@
 **A fully procedural ocean and extreme weather simulation that runs in a browser tab.**
 
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-token--gremlin.github.io-6fd6ff.svg)](https://token-gremlin.github.io/natural-disasters/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![CI](https://github.com/Token-Gremlin/natural-disasters/actions/workflows/ci.yml/badge.svg)](https://github.com/Token-Gremlin/natural-disasters/actions/workflows/ci.yml)
 [![Three.js](https://img.shields.io/badge/three.js-r169-black.svg)](https://threejs.org)
 [![WebGL2](https://img.shields.io/badge/WebGL2-GLSL3-red.svg)](https://registry.khronos.org/webgl/specs/latest/2.0/)
 
 ### ▶ [Run it in your browser](https://token-gremlin.github.io/natural-disasters/)
 
-![Clear sky over open ocean with a sun glitter path](docs/media/clear-sky.png)
+![Clear sky over open ocean with a sun glitter path](media/clear-sky.png)
 
 ABYSSAL is a real-time cinematic ocean built entirely out of maths. There are no
 textures, meshes, HDRIs or sound files in this repository — every wave, cloud,
@@ -93,9 +93,9 @@ film grain and vignette. Quality adapts at runtime to hold a frame budget.
 
 | | |
 |---|---|
-| ![Fair-weather cumulus field](docs/media/cumulus-field.png) | ![Trade wind conditions](docs/media/trade-wind.png) |
+| ![Fair-weather cumulus field](media/cumulus-field.png) | ![Trade wind conditions](media/trade-wind.png) |
 | *Fair-weather cumulus, clear day* | *Trade wind, Beaufort 5* |
-| ![Storm deck seen from below](docs/media/storm-deck.png) | ![Violent storm sea state](docs/media/violent-storm-sea.png) |
+| ![Storm deck seen from below](media/storm-deck.png) | ![Violent storm sea state](media/violent-storm-sea.png) |
 | *Cumulonimbus deck, violent storm* | *Beaufort 11, mountainous sea* |
 
 ---
@@ -334,16 +334,16 @@ expensive for phone-class hardware at any useful resolution.
 
 ## Contributing
 
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for
+Contributions are welcome. Please read [CONTRIBUTING.md](../CONTRIBUTING.md) for
 how the project is organised, what a good change looks like and how to verify a
 rendering change before opening a pull request. By taking part you agree to the
-[Code of Conduct](CODE_OF_CONDUCT.md).
+[Code of Conduct](../CODE_OF_CONDUCT.md).
 
 ---
 
 ## License
 
-[MIT](LICENSE) — free for any use, including commercially. Attribution is
+[MIT](../LICENSE) — free for any use, including commercially. Attribution is
 appreciated but not required.
 
 ---
